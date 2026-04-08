@@ -1,0 +1,10 @@
+C:\Users\305-9\Desktop\Гончаров\Ind zad 2\Zad 9\Zad 9\bin\Debug\Zad 9.exe.config
+C:\Users\305-9\Desktop\Гончаров\Ind zad 2\Zad 9\Zad 9\bin\Debug\Zad 9.exe
+C:\Users\305-9\Desktop\Гончаров\Ind zad 2\Zad 9\Zad 9\bin\Debug\Zad 9.pdb
+C:\Users\305-9\Desktop\Гончаров\Ind zad 2\Zad 9\Zad 9\obj\Debug\Zad 9.csproj.AssemblyReference.cache
+C:\Users\305-9\Desktop\Гончаров\Ind zad 2\Zad 9\Zad 9\obj\Debug\Zad_9.Form1.resources
+C:\Users\305-9\Desktop\Гончаров\Ind zad 2\Zad 9\Zad 9\obj\Debug\Zad_9.Properties.Resources.resources
+C:\Users\305-9\Desktop\Гончаров\Ind zad 2\Zad 9\Zad 9\obj\Debug\Zad 9.csproj.GenerateResource.cache
+C:\Users\305-9\Desktop\Гончаров\Ind zad 2\Zad 9\Zad 9\obj\Debug\Zad 9.csproj.CoreCompileInputs.cache
+C:\Users\305-9\Desktop\Гончаров\Ind zad 2\Zad 9\Zad 9\obj\Debug\Zad 9.exe
+C:\Users\305-9\Desktop\Гончаров\Ind zad 2\Zad 9\Zad 9\obj\Debug\Zad 9.pdb

@@ -1,0 +1,9 @@
+C:\Users\305-9\Desktop\Гончаров\Ind zad 2\Zad 4\Zad 4\obj\Debug\Zad 4.csproj.AssemblyReference.cache
+C:\Users\305-9\Desktop\Гончаров\Ind zad 2\Zad 4\Zad 4\obj\Debug\Zad 4.csproj.CoreCompileInputs.cache
+C:\Users\305-9\Desktop\Гончаров\prKol_ind2_GoncharovSergey\Zad 4\Zad 4\bin\Debug\Zad 4.exe.config
+C:\Users\305-9\Desktop\Гончаров\prKol_ind2_GoncharovSergey\Zad 4\Zad 4\bin\Debug\Zad 4.exe
+C:\Users\305-9\Desktop\Гончаров\prKol_ind2_GoncharovSergey\Zad 4\Zad 4\bin\Debug\Zad 4.pdb
+C:\Users\305-9\Desktop\Гончаров\prKol_ind2_GoncharovSergey\Zad 4\Zad 4\obj\Debug\Zad 4.csproj.AssemblyReference.cache
+C:\Users\305-9\Desktop\Гончаров\prKol_ind2_GoncharovSergey\Zad 4\Zad 4\obj\Debug\Zad 4.csproj.CoreCompileInputs.cache
+C:\Users\305-9\Desktop\Гончаров\prKol_ind2_GoncharovSergey\Zad 4\Zad 4\obj\Debug\Zad 4.exe
+C:\Users\305-9\Desktop\Гончаров\prKol_ind2_GoncharovSergey\Zad 4\Zad 4\obj\Debug\Zad 4.pdb
